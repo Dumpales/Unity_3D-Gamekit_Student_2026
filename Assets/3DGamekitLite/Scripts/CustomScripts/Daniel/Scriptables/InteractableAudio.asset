@@ -19,13 +19,13 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
-  SFX_RockDestroy:
+  SFX_oneshot_RockDestroy:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1386017902
+      Data2: 1280939834
+      Data3: 415295876
+      Data4: -421152466
+    Path: event:/SFX_oneshot_RockDestroy
   switchAudio:
     Guid:
       Data1: 0
@@ -33,11 +33,18 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
-  doorAudio:
+  ENV_oneshot_Door:
     Guid:
       Data1: 0
       Data2: 0
       Data3: 0
       Data4: 0
     Path: 
-  doorOpen: 0
+  DoorOpen:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  doorOpened: 0
